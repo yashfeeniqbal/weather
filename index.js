@@ -25,8 +25,8 @@ if(degree <50 && degree >= 0){
 }
    else{
     if(degree <=-1){
-        document.write( "<div class='weather back-img-6'>" + "<i class='bi bi-snow3'></i>" +"<h1> Freezing cold! </h1>" +  + "<p>It's officially blanket-and-hot-chocolate weather</p>" +"</div>")
- 
+        document.write( "<div class='weather back-img-6'>" + "<i class='bi bi-snow3'></i>" +"<h1> Freezing cold! </h1>" +  "<p>It's officially blanket-and-hot-chocolate weather</p>" +"</div>")
+
  } else{
     document.write( "<div class='weather back-img-7'>" + "<i class='bi bi-sun-fill'></i>" +"<h1>Heatwave conditions!</h1>" + "<p>Stepping outside feels like touching fire</p>" +"</div>")
  } 
